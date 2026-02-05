@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 /* eslint-disable no-unused-vars */
+=======
+>>>>>>> 651a9b7d6a2d37dc54d56309bd13713dfebcf130
 import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
@@ -10,6 +13,7 @@ import { MapDemo1 } from "./components/MapDemo1";
 import { MapDemo2 } from "./components/MapDemo2";
 import { MapDemo3 } from "./components/MapDemo3";
 import { MapDemo4 } from "./components/MapDemo4";
+<<<<<<< HEAD
 // eslint-disable-next-line no-unused-vars
 import { MapDemo5 } from "./components/MapDemo5";
 import { Route, Routes } from "react-router-dom";
@@ -38,6 +42,23 @@ function App() {
         <Route path="/teamDetails/:name" element={<TeamDetails />}></Route>
         <Route path="/*" element={<ErrorNotFound />}></Route>
       </Routes>
+=======
+import { MapDemo5 } from "./components/MapDemo5";
+import MapDemo6 from "./components/MapDemo6";
+import MapDemo7 from "./components/MapDemo7";
+import MapDemo8 from "./components/MapDemo8";
+import MApDemo9 from "./components/MApDemo9";
+import MapDemo10 from "./components/MapDemo10";
+
+function App() {
+
+
+  return (
+    <div>
+      <HeaderComponent></HeaderComponent>
+      <MapDemo10></MapDemo10>
+      <FooterComponent></FooterComponent>
+>>>>>>> 651a9b7d6a2d37dc54d56309bd13713dfebcf130
     </div>
   );
 }

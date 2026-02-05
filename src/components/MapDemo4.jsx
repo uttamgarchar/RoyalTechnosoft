@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+/* eslint-disable no-unused-vars */
+/* eslint-disable react/jsx-key */
+
+>>>>>>> 651a9b7d6a2d37dc54d56309bd13713dfebcf130
 import React from "react";
 
 export const MapDemo4 = () => {
@@ -11,25 +17,26 @@ export const MapDemo4 = () => {
       <h1>MAP DEMO 4</h1>
       <table className="table table-dark">
         <thead>
-            <tr>
-                <th>ID</th>
-                <th>NAME</th>
-                <th>POPULATION</th>
-                <th>AQI</th>
-            </tr>
+
+          <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>POPULATION</th>
+            <th>AQI</th>
+          </tr>
         </thead>
         <tbody>
-            {
-                cities.map((city)=>{
-                    return <tr>
-                        <td>{city.id}</td>
-                        <td>{city.name}</td>
-                        <td>{city.pop}</td>
-                        <td>{city.AQI}</td>
-                    </tr>
-                })
-            }
-        </tbody>
+          {
+            cities.map((city) => {
+              return <tr>
+                <td>{city.id}</td>
+                <td>{city.name}</td>
+                <td>{city.pop}</td>
+                <td>{city.AQI}</td>
+              </tr>
+            })
+          }
+        </tbody >
       </table>
     </div>
   );
