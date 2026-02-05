@@ -1,9 +1,8 @@
-<<<<<<< HEAD
-=======
+
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/jsx-key */
 
->>>>>>> 651a9b7d6a2d37dc54d56309bd13713dfebcf130
+
 import React from "react";
 
 export const MapDemo4 = () => {
